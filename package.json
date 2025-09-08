@@ -1,0 +1,24 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "\"# Express.js-\"",
+  "main": "Server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rushikesh8177/Express.js-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rushikesh8177/Express.js-/issues"
+  },
+  "homepage": "https://github.com/Rushikesh8177/Express.js-#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
